@@ -1,5 +1,5 @@
 
-namespace EasyBluetooth {
+namespace bluetooth for micro:bit {
     let started = false
     let connected = false
     let lastMessage = ""
