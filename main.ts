@@ -1,5 +1,5 @@
 
-namespace bluetooth for micro:bit {
+namespace bluetooth_for_microbit {
     let started = false
     let connected = false
     let lastMessage = ""
