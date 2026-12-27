@@ -1,6 +1,6 @@
 {
     "name": "Bluetooth for micro:bit",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "Bluetooth functionality for micro:bit projects",
     "dependencies": {
         "core": "*",
