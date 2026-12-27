@@ -1,9 +1,10 @@
 {
     "name": "Bluetooth for micro:bit",
-    "version": "1.0.0",
+    "version": "1.2.0",
     "description": "Bluetooth functionality for micro:bit projects",
     "dependencies": {
-        "core": "*"
+        "core": "*",
+        "bluetooth": "*"
     },
     "files": [
         "main.ts"
